@@ -1,0 +1,8 @@
+/* Account Dashboard Core Styles */
+#dashboard-stats-row .ms-card {
+    transition: transform 0.2s;
+}
+
+#dashboard-stats-row .ms-card:hover {
+    transform: translateY(-2px);
+}

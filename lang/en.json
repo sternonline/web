@@ -1,0 +1,83 @@
+{
+    "lang": {
+        "current": "EN",
+        "en": "English",
+        "th": "Thai",
+        "zh": "Chinese",
+        "fr": "French",
+        "ja": "Japanese"
+    },
+    "nav": {
+        "home": "Home",
+        "promotions": "Promotions",
+        "login": "Login",
+        "register": "Register"
+    },
+    "user": {
+        "guest": "Guest",
+        "login_business": "Login \/ Business",
+        "dashboard": "Dashboard",
+        "profile": "Profile",
+        "logout": "Logout"
+    },
+    "loader": {
+        "preparing": "Preparing system...",
+        "preparing_user": "Preparing user data..."
+    },
+    "auth": {
+        "title": "Business Login",
+        "subtitle": "Access your merchant dashboard",
+        "username": "Username",
+        "username_placeholder": "Enter your username",
+        "password": "Password",
+        "password_placeholder": "Enter your password",
+        "login_btn": "Login to Dashboard",
+        "no_account": "Don't have an account?",
+        "register_here": "Register here",
+        "login_success": "Login successful!",
+        "login_error": "Invalid username or password"
+    },
+    "common": {
+        "loading": "Loading...",
+        "error": "An error occurred",
+        "not_found": "Page not found",
+        "save": "Save",
+        "cancel": "Cancel",
+        "confirm": "Confirm",
+        "close": "Close",
+        "search": "Search",
+        "online": "Online"
+    },
+    "menu.admin": "Administration",
+    "menu.settings": "Settings",
+    "menu.super.admin": "Super Admin",
+    "menu.sa.businesses": "Businesses",
+    "menu.sa.users": "All Users",
+    "menu.sa.roles": "Roles",
+    "menu.admin.employees": "Employees",
+    "menu.admin.sales": "Sales",
+    "menu.settings.services": "Services",
+    "menu.employees": "Staff Zone",
+    "menu.employees.roster": "Roster",
+    "menu.customer": "Customers",
+    "menu.booking": "Booking",
+    "menu.pos": "POS",
+    "menu.pos.sell.summary": "Sell Summary",
+    "menu.pos.sell": "Sell",
+    "menu.pos.servicein": "Check-in",
+    "menu.pos.serviceout": "Check-out",
+    "menu.pos.service.summary": "Service Summary",
+    "menu.admin.rooms": "Rooms",
+    "menu.sa.migration": "Migration",
+    "menu.settings.options": "Options",
+    "menu.reports": "Reports",
+    "reports.deposit_title": "Deposit & Liability Report",
+    "menu.reports_sell": "Sales Report",
+    "menu.reports_service": "Service Usage",
+    "menu.reports_commission": "Commission",
+    "menu.reports_wage": "Wage",
+    "menu.booking_tax": "Booking Tax",
+    "reports.attendances_title": "Attendance Report",
+    "menu.settings.payments": "Payment Methods",
+    "menu.sa.version_control": "Version Control"
+}

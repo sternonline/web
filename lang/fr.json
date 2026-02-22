@@ -1,0 +1,82 @@
+{
+    "lang": {
+        "current": "FR",
+        "en": "Anglais",
+        "th": "Thaï",
+        "zh": "Chinois",
+        "fr": "Français",
+        "ja": "Japonais"
+    },
+    "nav": {
+        "home": "Accueil",
+        "promotions": "Promotions",
+        "login": "Connexion",
+        "register": "S'inscrire"
+    },
+    "user": {
+        "guest": "Invité",
+        "login_business": "Connexion \/ Entreprise",
+        "dashboard": "Tableau de bord",
+        "profile": "Profil",
+        "logout": "Se déconnecter"
+    },
+    "loader": {
+        "preparing": "Préparation du système...",
+        "preparing_user": "Préparation des données utilisateur..."
+    },
+    "auth": {
+        "title": "Connexion Entreprise",
+        "subtitle": "Accédez à votre tableau de bord marchand",
+        "username": "Nom d'utilisateur",
+        "username_placeholder": "Entrez votre nom d'utilisateur",
+        "password": "Mot de passe",
+        "password_placeholder": "Entrez votre mot de passe",
+        "login_btn": "Connexion au tableau de bord",
+        "no_account": "Vous n'avez pas de compte?",
+        "register_here": "Inscrivez-vous ici",
+        "login_success": "Connexion réussie!",
+        "login_error": "Nom d'utilisateur ou mot de passe invalide"
+    },
+    "common": {
+        "loading": "Chargement...",
+        "error": "Une erreur s'est produite",
+        "not_found": "Page introuvable",
+        "save": "Enregistrer",
+        "cancel": "Annuler",
+        "confirm": "Confirmer",
+        "close": "Fermer",
+        "search": "Rechercher"
+    },
+    "menu.admin": "Administration",
+    "menu.settings": "Paramètres",
+    "menu.super.admin": "Super Admin",
+    "menu.sa.businesses": "Businesses",
+    "menu.sa.users": "All Users",
+    "menu.sa.roles": "Roles",
+    "menu.admin.employees": "Employees",
+    "menu.admin.sales": "Sales",
+    "menu.settings.services": "Services",
+    "menu.employees": "Staff Zone",
+    "menu.employees.roster": "Roster",
+    "menu.customer": "Clients",
+    "menu.booking": "Réservations",
+    "menu.pos": "POS",
+    "menu.pos.sell.summary": "Sell Summary",
+    "menu.pos.sell": "Sell",
+    "menu.pos.servicein": "Check-in",
+    "menu.pos.serviceout": "Check-out",
+    "menu.pos.service.summary": "Service Summary",
+    "menu.admin.rooms": "Rooms",
+    "menu.sa.migration": "Migration",
+    "menu.settings.options": "Options",
+    "menu.reports": "Rapports",
+    "reports.deposit_title": "Deposit & Liability Report",
+    "menu.reports_sell": "Sales Report",
+    "menu.reports_service": "Service Usage",
+    "menu.reports_commission": "Commission",
+    "menu.reports_wage": "Wage",
+    "menu.booking_tax": "Booking Tax",
+    "reports.attendances_title": "Attendance Report",
+    "menu.settings.payments": "Payment Methods",
+    "menu.sa.version_control": "Version Control"
+}

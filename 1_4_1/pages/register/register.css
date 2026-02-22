@@ -1,0 +1,17 @@
+/* Register Module Specific Styles */
+#register-card {
+    box-shadow: var(--ms-box-shadow-lg);
+    border: none;
+    border-radius: var(--ms-border-radius-lg);
+}
+
+#register-card .ms-card-header {
+    background-color: var(--ms-success);
+    color: var(--ms-white);
+    border-radius: var(--ms-border-radius-lg) var(--ms-border-radius-lg) 0 0;
+    padding: 1.5rem;
+}
+
+#register-card .ms-card-header .ms-text-muted {
+    color: rgba(255,255,255,0.8) !important;
+}

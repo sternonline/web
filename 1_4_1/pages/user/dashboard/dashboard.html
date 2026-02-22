@@ -1,0 +1,33 @@
+<div class="ms-container ms-mt-4">
+    <div class="ms-d-flex ms-justify-content-between ms-align-items-center ms-mb-4">
+        <h2 id="dashboard-welcome-msg" class="ms-mb-0">Welcome back!</h2>
+        <span class="ms-badge ms-badge-primary" id="dashboard-role-badge">Role: Unknown</span>
+    </div>
+
+    <div class="ms-row">
+        <!-- Branch Access Column -->
+        <div class="ms-col-md-5 ms-mb-4">
+            <div class="ms-card ms-h-100">
+                <div class="ms-card-header ms-d-flex ms-justify-content-between ms-align-items-center">
+                    <h4 class="ms-mb-0"><i class="fa-solid fa-store ms-me-2"></i> สาขาที่คุณมีสิทธิ์</h4>
+                    <span class="ms-text-muted ms-fs-sm" id="dashboard-branch-count">0 สาขา</span>
+                </div>
+                <div class="ms-card-body p-0 ms-h-300 ms-overflow-y-auto" id="dashboard-branches-container">
+                    <div class="ms-p-4 ms-text-center ms-text-muted">กำลังโหลดข้อมูล...</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Role Permissions & Menu Column -->
+        <div class="ms-col-md-7 ms-mb-4">
+            <div class="ms-card ms-h-100">
+                <div class="ms-card-header">
+                    <h4 class="ms-mb-0"><i class="fa-solid fa-shield-halved ms-me-2"></i> สิทธิ์และเมนูเข้าถึง</h4>
+                </div>
+                <div class="ms-card-body ms-p-0 ms-h-300 ms-overflow-y-auto" id="dashboard-permissions-container">
+                    <div class="ms-p-4 ms-text-center ms-text-muted">กำลังโหลดข้อมูล...</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

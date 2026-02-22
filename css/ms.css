@@ -1,0 +1,1762 @@
+/* MS Bootstrap-like Styles */
+:root {
+    --ms-primary: #7fb382;
+    /* Earth tone light green */
+    --ms-secondary: #a3a89b;
+    /* Earthy grayish green */
+    --ms-success: #6b8f71;
+    /* Darker earth green for success */
+    --ms-danger: #d97d74;
+    /* Earthy red */
+    --ms-warning: #e6b981;
+    /* Earthy yellow/orange */
+    --ms-info: #85a6b2;
+    /* Earthy blue */
+    --ms-light: #f4f6f4;
+    /* Very light earthy background */
+    --ms-dark: #4a5446;
+    /* Dark earthy green/gray for text/footer */
+    --ms-white: #ffffff;
+    --ms-gray: #889082;
+
+    --ms-font-family-sans-serif: "Sarabun", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    --ms-font-family-monospace: SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+
+    --ms-border-radius: 0.25rem;
+    --ms-border-radius-lg: 0.5rem;
+    --ms-border-radius-sm: 0.2rem;
+
+    --ms-box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075);
+    --ms-box-shadow-lg: 0 1rem 3rem rgba(0, 0, 0, 0.175);
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--ms-font-family-sans-serif);
+    font-size: 1rem;
+    font-weight: 400;
+    line-height: 1.5;
+    color: var(--ms-dark);
+    background-color: var(--ms-white);
+    margin: 0;
+}
+
+/* Base App Layout (Sticky Footer) */
+.ms-app {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+#app-content {
+    flex: 1 0 auto;
+}
+
+/* Container */
+.ms-container {
+    width: 100%;
+    padding-right: 15px;
+    padding-left: 15px;
+    margin-right: auto;
+    margin-left: auto;
+}
+
+@media (min-width: 576px) {
+    .ms-container {
+        max-width: 540px;
+    }
+}
+
+@media (min-width: 768px) {
+    .ms-container {
+        max-width: 720px;
+    }
+}
+
+@media (min-width: 992px) {
+    .ms-container {
+        max-width: 960px;
+    }
+}
+
+@media (min-width: 1200px) {
+    .ms-container {
+        max-width: 1140px;
+    }
+}
+
+/* Grid System */
+.ms-row {
+    display: flex;
+    flex-wrap: wrap;
+    margin-right: -15px;
+    margin-left: -15px;
+}
+
+.ms-col {
+    position: relative;
+    width: 100%;
+    padding-right: 15px;
+    padding-left: 15px;
+}
+
+.ms-col-1 {
+    flex: 0 0 8.333333%;
+    max-width: 8.333333%;
+}
+
+.ms-col-2 {
+    flex: 0 0 16.666667%;
+    max-width: 16.666667%;
+}
+
+.ms-col-3 {
+    flex: 0 0 25%;
+    max-width: 25%;
+}
+
+.ms-col-4 {
+    flex: 0 0 33.333333%;
+    max-width: 33.333333%;
+}
+
+.ms-col-6 {
+    flex: 0 0 50%;
+    max-width: 50%;
+}
+
+.ms-col-8 {
+    flex: 0 0 66.666667%;
+    max-width: 66.666667%;
+}
+
+.ms-col-9 {
+    flex: 0 0 75%;
+    max-width: 75%;
+}
+
+.ms-col-12 {
+    flex: 0 0 100%;
+    max-width: 100%;
+}
+
+/* Buttons */
+.ms-btn {
+    display: inline-block;
+    font-weight: 400;
+    text-align: center;
+    white-space: nowrap;
+    vertical-align: middle;
+    user-select: none;
+    border: 1px solid transparent;
+    padding: 0.375rem 0.75rem;
+    font-size: 1rem;
+    line-height: 1.5;
+    border-radius: var(--ms-border-radius);
+    transition: color 0.15s ease-in-out, background-color 0.15s ease-in-out, border-color 0.15s ease-in-out, box-shadow 0.15s ease-in-out;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.ms-btn:hover {
+    text-decoration: none;
+}
+
+.ms-btn:focus,
+.ms-btn.focus {
+    outline: 0;
+    box-shadow: 0 0 0 0.2rem rgba(0, 123, 255, 0.25);
+}
+
+.ms-btn-primary {
+    color: var(--ms-white);
+    background-color: var(--ms-primary);
+    border-color: var(--ms-primary);
+}
+
+.ms-btn-primary:hover {
+    color: var(--ms-white);
+    background-color: #6a9c6d;
+    border-color: #5c8a5f;
+}
+
+.ms-btn-secondary {
+    color: var(--ms-white);
+    background-color: var(--ms-secondary);
+    border-color: var(--ms-secondary);
+}
+
+.ms-btn-secondary:hover {
+    color: var(--ms-white);
+    background-color: #8c9184;
+    border-color: #7b8173;
+}
+
+.ms-btn-success {
+    color: var(--ms-white);
+    background-color: var(--ms-success);
+    border-color: var(--ms-success);
+}
+
+.ms-btn-success:hover {
+    color: var(--ms-white);
+    background-color: #58795d;
+    border-color: #4b6850;
+}
+
+.ms-btn-danger {
+    color: var(--ms-white);
+    background-color: var(--ms-danger);
+    border-color: var(--ms-danger);
+}
+
+.ms-btn-danger:hover {
+    color: var(--ms-white);
+    background-color: #bd6a62;
+    border-color: #a35b54;
+}
+
+.ms-btn-warning {
+    color: #212529;
+    background-color: var(--ms-warning);
+    border-color: var(--ms-warning);
+}
+
+.ms-btn-warning:hover {
+    color: #212529;
+    background-color: #cc9f6b;
+    border-color: #b58d5f;
+}
+
+.ms-btn-info {
+    color: var(--ms-white);
+    background-color: var(--ms-info);
+    border-color: var(--ms-info);
+}
+
+.ms-btn-info:hover {
+    color: var(--ms-white);
+    background-color: #6b8893;
+    border-color: #5b747d;
+}
+
+.ms-btn-light {
+    color: #212529;
+    background-color: var(--ms-light);
+    border-color: var(--ms-light);
+}
+
+.ms-btn-light:hover {
+    color: #212529;
+    background-color: #e2e6ea;
+    border-color: #dae0e5;
+}
+
+.ms-btn-dark {
+    color: var(--ms-white);
+    background-color: var(--ms-dark);
+    border-color: var(--ms-dark);
+}
+
+.ms-btn-dark:hover {
+    color: var(--ms-white);
+    background-color: #23272b;
+    border-color: #1d2124;
+}
+
+.ms-btn-outline-primary {
+    color: var(--ms-primary);
+    background-color: transparent;
+    background-image: none;
+    border-color: var(--ms-primary);
+}
+
+.ms-btn-outline-primary:hover {
+    color: var(--ms-white);
+    background-color: var(--ms-primary);
+    border-color: var(--ms-primary);
+}
+
+/* Button Sizes */
+.ms-btn-sm {
+    padding: 0.25rem 0.5rem;
+    font-size: 0.875rem;
+    line-height: 1.5;
+    border-radius: var(--ms-border-radius-sm);
+}
+
+.ms-btn-lg {
+    padding: 0.5rem 1rem;
+    font-size: 1.25rem;
+    line-height: 1.5;
+    border-radius: var(--ms-border-radius-lg);
+}
+
+.ms-btn-block {
+    display: block;
+    width: 100%;
+}
+
+/* Form Controls */
+.ms-form-group {
+    margin-bottom: 1rem;
+}
+
+.ms-form-label {
+    display: inline-block;
+    margin-bottom: 0.5rem;
+    font-weight: 500;
+}
+
+.ms-form-control {
+    display: block;
+    width: 100%;
+    height: calc(1.5em + 0.75rem + 2px);
+    padding: 0.375rem 0.75rem;
+    font-size: 1rem;
+    font-weight: 400;
+    line-height: 1.5;
+    color: #495057;
+    background-color: var(--ms-white);
+    background-clip: padding-box;
+    border: 1px solid #ced4da;
+    border-radius: var(--ms-border-radius);
+    transition: border-color 0.15s ease-in-out, box-shadow 0.15s ease-in-out;
+}
+
+.ms-form-control:focus {
+    color: #495057;
+    background-color: var(--ms-white);
+    border-color: #80bdff;
+    outline: 0;
+    box-shadow: 0 0 0 0.2rem rgba(0, 123, 255, 0.25);
+}
+
+.ms-form-control::placeholder {
+    color: #6c757d;
+    opacity: 1;
+}
+
+/* Alerts */
+.ms-alert {
+    position: relative;
+    padding: 0.75rem 1.25rem;
+    margin-bottom: 1rem;
+    border: 1px solid transparent;
+    border-radius: var(--ms-border-radius);
+}
+
+.ms-alert-primary {
+    color: #004085;
+    background-color: #cce5ff;
+    border-color: #b8daff;
+}
+
+.ms-alert-secondary {
+    color: #383d41;
+    background-color: #e2e3e5;
+    border-color: #d6d8db;
+}
+
+.ms-alert-success {
+    color: #155724;
+    background-color: #d4edda;
+    border-color: #c3e6cb;
+}
+
+.ms-alert-danger {
+    color: #721c24;
+    background-color: #f8d7da;
+    border-color: #f5c6cb;
+}
+
+.ms-alert-warning {
+    color: #856404;
+    background-color: #fff3cd;
+    border-color: #ffeaa7;
+}
+
+.ms-alert-info {
+    color: #0c5460;
+    background-color: #d1ecf1;
+    border-color: #bee5eb;
+}
+
+/* Cards */
+.ms-card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    word-wrap: break-word;
+    background-color: var(--ms-white);
+    background-clip: border-box;
+    border: 1px solid rgba(0, 0, 0, 0.125);
+    border-radius: var(--ms-border-radius);
+}
+
+.ms-card-body {
+    flex: 1 1 auto;
+    padding: 1.25rem;
+}
+
+.ms-card-title {
+    margin-bottom: 0.75rem;
+}
+
+.ms-card-subtitle {
+    margin-top: -0.375rem;
+    margin-bottom: 0;
+}
+
+.ms-card-text:last-child {
+    margin-bottom: 0;
+}
+
+.ms-card-header {
+    padding: 0.75rem 1.25rem;
+    margin-bottom: 0;
+    background-color: rgba(0, 0, 0, 0.03);
+    border-bottom: 1px solid rgba(0, 0, 0, 0.125);
+}
+
+.ms-card-footer {
+    padding: 0.75rem 1.25rem;
+    background-color: rgba(0, 0, 0, 0.03);
+    border-top: 1px solid rgba(0, 0, 0, 0.125);
+}
+
+/* Badges */
+.ms-badge {
+    display: inline-block;
+    padding: 0.25em 0.4em;
+    font-size: 75%;
+    font-weight: 700;
+    line-height: 1;
+    text-align: center;
+    white-space: nowrap;
+    vertical-align: baseline;
+    border-radius: var(--ms-border-radius);
+    transition: color 0.15s ease-in-out, background-color 0.15s ease-in-out, border-color 0.15s ease-in-out, box-shadow 0.15s ease-in-out;
+}
+
+.ms-badge-primary {
+    color: var(--ms-white);
+    background-color: var(--ms-primary);
+}
+
+.ms-badge-secondary {
+    color: var(--ms-white);
+    background-color: var(--ms-secondary);
+}
+
+.ms-badge-success {
+    color: var(--ms-white);
+    background-color: var(--ms-success);
+}
+
+.ms-badge-danger {
+    color: var(--ms-white);
+    background-color: var(--ms-danger);
+}
+
+.ms-badge-warning {
+    color: #212529;
+    background-color: var(--ms-warning);
+}
+
+.ms-badge-info {
+    color: var(--ms-white);
+    background-color: var(--ms-info);
+}
+
+.ms-badge-light {
+    color: #212529;
+    background-color: var(--ms-light);
+}
+
+.ms-badge-dark {
+    color: var(--ms-white);
+    background-color: var(--ms-dark);
+}
+
+/* Progress */
+.ms-progress {
+    display: flex;
+    height: 1rem;
+    overflow: hidden;
+    font-size: 0.75rem;
+    background-color: #e9ecef;
+    border-radius: var(--ms-border-radius);
+}
+
+.ms-progress-bar {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    color: var(--ms-white);
+    text-align: center;
+    white-space: nowrap;
+    background-color: var(--ms-primary);
+    transition: width 0.6s ease;
+}
+
+/* Spinner */
+@keyframes ms-spin {
+    0% {
+        transform: rotate(0deg);
+    }
+
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+.ms-spinner-border {
+    display: inline-block;
+    width: 2rem;
+    height: 2rem;
+    vertical-align: text-bottom;
+    border: 0.25em solid currentColor;
+    border-right-color: transparent;
+    border-radius: 50%;
+    animation: ms-spin 0.75s linear infinite;
+}
+
+.ms-spinner-border-sm {
+    width: 1rem;
+    height: 1rem;
+    border-width: 0.125em;
+}
+
+/* Navbar */
+.ms-navbar-inner {
+    width: 100%;
+    padding: 0 15px;
+    display: flex;
+    flex-wrap: nowrap;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.ms-navbar {
+    position: sticky;
+    top: 0;
+    z-index: 1030;
+    display: flex;
+    flex-wrap: nowrap;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0.5rem 1rem;
+    background-color: var(--ms-primary);
+    color: var(--ms-white);
+    box-shadow: var(--ms-box-shadow);
+}
+
+.ms-navbar-brand {
+    display: inline-block;
+    padding-top: 0.3125rem;
+    padding-bottom: 0.3125rem;
+    margin-right: 1rem;
+    font-size: 1.25rem;
+    line-height: inherit;
+    white-space: nowrap;
+    color: var(--ms-white);
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.ms-navbar-nav {
+    display: flex;
+    flex-direction: column;
+    padding-left: 0;
+    margin-bottom: 0;
+    list-style: none;
+}
+
+.ms-nav-link {
+    display: block;
+    padding: 0.5rem 1rem;
+    color: rgba(255, 255, 255, 0.75);
+    text-decoration: none;
+    white-space: nowrap;
+    cursor: pointer;
+    transition: color 0.15s ease-in-out;
+}
+
+.ms-nav-link:hover,
+.ms-nav-link.active {
+    color: var(--ms-white);
+}
+
+.ms-navbar-toggler {
+    padding: 0.25rem 0.75rem;
+    font-size: 1.25rem;
+    line-height: 1;
+    background-color: transparent;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: var(--ms-border-radius);
+    color: var(--ms-white);
+    cursor: pointer;
+}
+
+.ms-navbar-toggler-icon {
+    font-size: 1.5rem;
+    line-height: 1;
+}
+
+.ms-navbar-collapse {
+    flex-basis: auto;
+    flex-grow: 1;
+    align-items: center;
+    display: none;
+}
+
+.ms-navbar-collapse.show {
+    display: block;
+}
+
+@media (min-width: 768px) {
+    .ms-navbar-expand-md {
+        flex-flow: row nowrap;
+        justify-content: flex-start;
+    }
+
+    .ms-navbar-expand-md .ms-navbar-nav {
+        flex-direction: row;
+    }
+
+    .ms-navbar-expand-md .ms-navbar-collapse {
+        display: flex !important;
+        flex-basis: auto;
+    }
+
+    .ms-navbar-expand-md .ms-navbar-toggler {
+        display: none;
+    }
+}
+
+/* Footer & Mobile Bottom Nav */
+.ms-footer {
+    position: sticky;
+    bottom: 0;
+    z-index: 1020;
+    background-color: var(--ms-dark);
+    color: var(--ms-white);
+    padding: 2rem 0;
+    margin-top: 3rem;
+}
+
+.ms-mobile-bottom-nav {
+    display: none;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background-color: var(--ms-white);
+    box-shadow: 0 -2px 10px rgba(0, 0, 0, 0.1);
+    z-index: 1000;
+}
+
+.ms-mobile-nav-item {
+    flex: 1;
+    text-align: center;
+    padding: 0.75rem 0;
+    color: var(--ms-secondary);
+    text-decoration: none;
+    font-size: 0.8rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.ms-mobile-nav-item.active {
+    color: var(--ms-primary);
+}
+
+.ms-mobile-nav-icon {
+    font-size: 1.2rem;
+    margin-bottom: 0.2rem;
+}
+
+@media (max-width: 767px) {
+    .ms-footer {
+        padding-bottom: 5rem;
+        /* space for mobile nav */
+    }
+
+    .ms-mobile-bottom-nav {
+        display: flex;
+    }
+
+    .ms-hide-mobile {
+        display: none !important;
+    }
+}
+
+/* SPA Sections */
+.ms-section {
+    display: none;
+    animation: fadeIn 0.3s ease-in-out;
+}
+
+.ms-section.active {
+    display: block;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+/* Hero Section */
+.ms-hero {
+    background: linear-gradient(135deg, var(--ms-primary), var(--ms-info));
+    color: var(--ms-white);
+    padding: 4rem 2rem;
+    border-radius: var(--ms-border-radius-lg);
+    margin-bottom: 2rem;
+    text-align: center;
+}
+
+.ms-hero h1 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+.ms-hero p {
+    font-size: 1.2rem;
+    opacity: 0.9;
+    margin-bottom: 2rem;
+}
+
+.ms-d-none {
+    display: none !important;
+}
+
+.ms-d-block {
+    display: block !important;
+}
+
+.ms-d-inline {
+    display: inline !important;
+}
+
+.ms-d-inline-block {
+    display: inline-block !important;
+}
+
+.ms-d-flex {
+    display: flex !important;
+}
+
+.ms-text-center {
+    text-align: center !important;
+}
+
+.ms-text-left {
+    text-align: left !important;
+}
+
+.ms-text-right {
+    text-align: right !important;
+}
+
+.ms-m-0 {
+    margin: 0 !important;
+}
+
+.ms-m-1 {
+    margin: 0.25rem !important;
+}
+
+.ms-m-2 {
+    margin: 0.5rem !important;
+}
+
+.ms-m-3 {
+    margin: 1rem !important;
+}
+
+.ms-m-4 {
+    margin: 1.5rem !important;
+}
+
+.ms-m-5 {
+    margin: 3rem !important;
+}
+
+.ms-mr-auto {
+    margin-right: auto !important;
+}
+
+.ms-p-0 {
+    padding: 0 !important;
+}
+
+.ms-p-1 {
+    padding: 0.25rem !important;
+}
+
+.ms-p-2 {
+    padding: 0.5rem !important;
+}
+
+.ms-p-3 {
+    padding: 1rem !important;
+}
+
+.ms-p-4 {
+    padding: 1.5rem !important;
+}
+
+.ms-p-5 {
+    padding: 3rem !important;
+}
+
+.ms-mt-0 {
+    margin-top: 0 !important;
+}
+
+.ms-mt-1 {
+    margin-top: 0.25rem !important;
+}
+
+.ms-mt-2 {
+    margin-top: 0.5rem !important;
+}
+
+.ms-mt-3 {
+    margin-top: 1rem !important;
+}
+
+.ms-mt-4 {
+    margin-top: 1.5rem !important;
+}
+
+.ms-mt-5 {
+    margin-top: 3rem !important;
+}
+
+.ms-mb-0 {
+    margin-bottom: 0 !important;
+}
+
+.ms-mb-1 {
+    margin-bottom: 0.25rem !important;
+}
+
+.ms-mb-2 {
+    margin-bottom: 0.5rem !important;
+}
+
+.ms-mb-3 {
+    margin-bottom: 1rem !important;
+}
+
+.ms-mb-4 {
+    margin-bottom: 1.5rem !important;
+}
+
+/* Utilities used in JS */
+.ms-justify-content-center {
+    justify-content: center !important;
+}
+
+.ms-align-items-center {
+    align-items: center !important;
+}
+
+.ms-text-muted {
+    color: var(--ms-secondary) !important;
+}
+
+.ms-text-white {
+    color: var(--ms-white) !important;
+}
+
+.ms-text-primary {
+    color: var(--ms-primary) !important;
+}
+
+.ms-text-success {
+    color: var(--ms-success) !important;
+}
+
+.ms-text-info {
+    color: var(--ms-info) !important;
+}
+
+.ms-bg-primary {
+    background-color: var(--ms-primary) !important;
+}
+
+.ms-bg-warning {
+    background-color: var(--ms-warning) !important;
+}
+
+.ms-bg-success {
+    background-color: var(--ms-success) !important;
+}
+
+.ms-bg-danger {
+    background-color: var(--ms-danger) !important;
+}
+
+.ms-p-2 {
+    padding: 0.5rem !important;
+}
+
+.ms-p-3 {
+    padding: 1rem !important;
+}
+
+.ms-p-4 {
+    padding: 1.5rem !important;
+}
+
+/* ==========================================================================
+   Progress Bar Components
+   ========================================================================== */
+.ms-progress {
+    display: flex;
+    height: 8px;
+    /* Default height */
+    overflow: hidden;
+    background-color: var(--ms-light);
+    border-radius: var(--ms-border-radius-sm, 0.25rem);
+}
+
+.ms-progress-sm {
+    height: 4px;
+}
+
+.ms-progress-lg {
+    height: 12px;
+}
+
+.ms-progress-bar {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    color: var(--ms-white);
+    text-align: center;
+    white-space: nowrap;
+    background-color: var(--ms-primary);
+    transition: width 0.6s ease;
+}
+
+/* Colors */
+.ms-progress-bar.ms-bg-success {
+    background-color: var(--ms-success) !important;
+}
+
+.ms-progress-bar.ms-bg-info {
+    background-color: var(--ms-info) !important;
+}
+
+.ms-progress-bar.ms-bg-warning {
+    background-color: var(--ms-warning) !important;
+}
+
+.ms-progress-bar.ms-bg-danger {
+    background-color: var(--ms-danger) !important;
+}
+
+/* Indeterminate Animation Class */
+.ms-progress-indeterminate {
+    width: 100%;
+    animation: ms-progress-indeterminate-anim 1.5s infinite linear;
+    transform-origin: 0% 50%;
+}
+
+@keyframes ms-progress-indeterminate-anim {
+    0% {
+        transform: translateX(-100%);
+    }
+
+    100% {
+        transform: translateX(100%);
+    }
+}
+
+/* ==========================================================================
+   Loading Screen Styles
+   ========================================================================== */
+.ms-app {
+    position: relative;
+    width: 100%;
+    min-height: 100vh;
+}
+
+.ms-loading-screen {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: var(--ms-white);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    z-index: 9999;
+    transition: opacity 0.5s ease-out, visibility 0.5s ease-out;
+}
+
+.ms-loading-screen.ms-loading-hidden {
+    opacity: 0;
+    visibility: hidden;
+}
+
+.ms-loader-content {
+    text-align: center;
+    animation: ms-fade-in-up 0.8s ease-out forwards;
+}
+
+.ms-loader-spinner {
+    width: 60px;
+    height: 60px;
+    border: 4px solid var(--ms-light);
+    border-top: 4px solid var(--ms-primary);
+    border-radius: 50%;
+    margin: 0 auto 20px;
+    animation: ms-spin 1s linear infinite;
+}
+
+.ms-loader-brand {
+    font-size: 2rem;
+    font-weight: 700;
+    color: var(--ms-dark);
+    margin-bottom: 0.5rem;
+    letter-spacing: 1px;
+}
+
+.ms-loader-text {
+    font-size: 1rem;
+    color: var(--ms-gray);
+    margin-bottom: 0;
+}
+
+
+
+@keyframes ms-fade-in-up {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ==========================================================================
+   Missing Spacing Utilities
+   ========================================================================== */
+.ms-mb-5 {
+    margin-bottom: 3rem !important;
+}
+
+.ms-ml-0 {
+    margin-left: 0 !important;
+}
+
+.ms-ml-1 {
+    margin-left: 0.25rem !important;
+}
+
+.ms-ml-2 {
+    margin-left: 0.5rem !important;
+}
+
+.ms-ml-3 {
+    margin-left: 1rem !important;
+}
+
+.ms-mr-0 {
+    margin-right: 0 !important;
+}
+
+.ms-mr-1 {
+    margin-right: 0.25rem !important;
+}
+
+.ms-mr-2 {
+    margin-right: 0.5rem !important;
+}
+
+.ms-mr-3 {
+    margin-right: 1rem !important;
+}
+
+.ms-pt-0 {
+    padding-top: 0 !important;
+}
+
+.ms-pt-1 {
+    padding-top: 0.25rem !important;
+}
+
+.ms-pt-2 {
+    padding-top: 0.5rem !important;
+}
+
+.ms-pt-3 {
+    padding-top: 1rem !important;
+}
+
+.ms-pt-4 {
+    padding-top: 1.5rem !important;
+}
+
+.ms-pb-0 {
+    padding-bottom: 0 !important;
+}
+
+.ms-pb-1 {
+    padding-bottom: 0.25rem !important;
+}
+
+.ms-pb-2 {
+    padding-bottom: 0.5rem !important;
+}
+
+.ms-pb-3 {
+    padding-bottom: 1rem !important;
+}
+
+.ms-pb-4 {
+    padding-bottom: 1.5rem !important;
+}
+
+.ms-pl-0 {
+    padding-left: 0 !important;
+}
+
+.ms-pr-0 {
+    padding-right: 0 !important;
+}
+
+/* ==========================================================================
+   Flex Utilities
+   ========================================================================== */
+.ms-flex-row {
+    flex-direction: row !important;
+}
+
+.ms-flex-column {
+    flex-direction: column !important;
+}
+
+.ms-flex-wrap {
+    flex-wrap: wrap !important;
+}
+
+.ms-flex-nowrap {
+    flex-wrap: nowrap !important;
+}
+
+.ms-flex-1 {
+    flex: 1 !important;
+}
+
+.ms-justify-content-start {
+    justify-content: flex-start !important;
+}
+
+.ms-justify-content-end {
+    justify-content: flex-end !important;
+}
+
+.ms-justify-content-center {
+    justify-content: center !important;
+}
+
+.ms-justify-content-between {
+    justify-content: space-between !important;
+}
+
+.ms-justify-content-around {
+    justify-content: space-around !important;
+}
+
+.ms-align-items-start {
+    align-items: flex-start !important;
+}
+
+.ms-align-items-end {
+    align-items: flex-end !important;
+}
+
+.ms-align-items-center {
+    align-items: center !important;
+}
+
+.ms-align-items-baseline {
+    align-items: baseline !important;
+}
+
+.ms-align-items-stretch {
+    align-items: stretch !important;
+}
+
+/* Width / Height */
+.ms-w-100 {
+    width: 100% !important;
+}
+
+.ms-w-75 {
+    width: 75% !important;
+}
+
+.ms-w-50 {
+    width: 50% !important;
+}
+
+.ms-w-25 {
+    width: 25% !important;
+}
+
+.ms-w-auto {
+    width: auto !important;
+}
+
+.ms-h-100 {
+    height: 100% !important;
+}
+
+/* ==========================================================================
+   Typography Utilities
+   ========================================================================== */
+.ms-text-danger {
+    color: var(--ms-danger) !important;
+}
+
+.ms-text-warning {
+    color: var(--ms-warning) !important;
+}
+
+.ms-text-dark {
+    color: var(--ms-dark) !important;
+}
+
+.ms-text-light {
+    color: var(--ms-light) !important;
+}
+
+.ms-text-secondary {
+    color: var(--ms-secondary) !important;
+}
+
+.ms-font-weight-bold {
+    font-weight: 700 !important;
+}
+
+.ms-font-weight-normal {
+    font-weight: 400 !important;
+}
+
+.ms-font-weight-light {
+    font-weight: 300 !important;
+}
+
+.ms-small {
+    font-size: 0.875rem !important;
+}
+
+/* Cursor */
+.ms-cursor-pointer {
+    cursor: pointer !important;
+}
+
+/* ==========================================================================
+   Navbar Utilities
+   ========================================================================== */
+/* Makes a flex container span full width (for navbar inner row) */
+.ms-navbar-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+}
+
+/* Brand with no extra padding (overrides ms-nav-link padding) */
+.ms-navbar-brand.ms-p-0,
+.ms-navbar-brand-bare {
+    padding: 0;
+}
+
+/* Horizontal navbar list (override default column direction) */
+.ms-navbar-nav-horizontal {
+    flex-direction: row;
+    align-items: center;
+    /* fix: prevents items stacking vertically in the row */
+    gap: 0.25rem;
+    /* space between lang and account <li> items */
+}
+
+/* 3-zone header layout helpers */
+
+/* Center zone: grows to fill available space (main navigation) */
+.ms-navbar-center {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    flex: 1 1 auto;
+    min-width: 0;
+    padding: 0 1rem;
+    gap: 0.25rem;
+    list-style: none;
+    margin: 0;
+}
+
+.ms-navbar-center > li {
+    display: flex;
+    align-items: center;
+}
+
+/* Right zone: wraps lang + account controls in a horizontal row */
+.ms-navbar-right {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 0;
+    flex-shrink: 0;
+}
+
+@media (max-width: 767px) {
+
+    .ms-navbar-collapse .ms-navbar-nav-horizontal,
+    .ms-navbar-collapse .ms-navbar-center,
+    .ms-navbar-collapse .ms-navbar-right {
+        flex-direction: column;
+        align-items: flex-end;
+        padding: 0;
+        margin-top: 1rem;
+        width: 100%;
+        gap: 0.5rem;
+    }
+
+    .ms-navbar-collapse .ms-navbar-right {
+        margin-top: 0.5rem;
+    }
+
+    /* Right-align all nav links in the collapsible menu */
+    .ms-navbar-collapse .ms-nav-link {
+        width: 100%;
+        text-align: right;
+        justify-content: flex-end;
+        /* for inline-flex items like ms-user-profile */
+        padding-right: 1rem;
+        padding-left: 0;
+    }
+}
+
+/* Ensure every .ms-dropdown inside the navbar right-zone is positioned */
+.ms-navbar-right .ms-dropdown,
+.ms-navbar-inner .ms-dropdown {
+    position: relative;
+}
+
+/* ==========================================================================
+   Avatar Component
+   ==========================================================================
+   Usage: <div class="ms-avatar">A</div>
+          <div class="ms-avatar ms-avatar-lg">AB</div>
+   ========================================================================== */
+.ms-avatar {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background-color: var(--ms-dark);
+    color: var(--ms-white);
+    font-weight: 700;
+    font-size: 0.9rem;
+    flex-shrink: 0;
+    text-transform: uppercase;
+    user-select: none;
+}
+
+.ms-avatar-sm {
+    width: 28px;
+    height: 28px;
+    font-size: 0.75rem;
+}
+
+.ms-avatar-lg {
+    width: 48px;
+    height: 48px;
+    font-size: 1.1rem;
+}
+
+/* ==========================================================================
+   User Profile Button
+   ==========================================================================
+   Usage:
+   <div class="ms-user-profile ms-dropdown-toggle">
+       <div class="ms-avatar">A</div>
+       <span class="ms-user-name">Alice</span>
+       <span class="ms-dropdown-chevron">▼</span>
+   </div>
+   ========================================================================== */
+.ms-user-profile {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.25rem 0.5rem;
+    /* breathing room so buttons don't collapse */
+    cursor: pointer;
+    border-radius: var(--ms-border-radius);
+    transition: background-color 0.15s ease;
+}
+
+/* Dropdown Header Styling (Standard) */
+.ms-dropdown-header {
+    display: block;
+    padding: 0.5rem 1.5rem;
+    margin-bottom: 0;
+    font-size: 0.875rem;
+    color: var(--ms-secondary);
+    white-space: nowrap;
+}
+
+/* Dropdown Group Header (Prominent with Hierarchy) */
+.ms-dropdown-group-header {
+    display: block;
+    padding: 0.5rem 1.5rem;
+    /* Slightly more top/bottom padding to make it stand out */
+    margin-bottom: 0.25rem;
+    margin-top: 0.5rem;
+    /* Larger gap before new group */
+    font-size: 0.85rem;
+    font-weight: 700;
+    /* Bolder font for prominence */
+    letter-spacing: 0.5px;
+    /* Adds a bit of premium feel */
+    color: var(--ms-primary);
+    /* Use primary color to stand out */
+    white-space: nowrap;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+    /* Subtle divider */
+}
+
+.ms-dropdown-group-header:first-child,
+li:first-child>.ms-dropdown-group-header {
+    margin-top: 0;
+    /* Remove top margin for the very first group */
+}
+
+.ms-user-profile:hover {
+    background-color: rgba(255, 255, 255, 0.12);
+}
+
+.ms-user-name {
+    font-size: 0.95rem;
+    font-weight: 500;
+    color: var(--ms-white);
+}
+
+.ms-dropdown-chevron {
+    font-size: 0.65rem;
+    opacity: 0.75;
+    transition: transform 0.2s ease;
+}
+
+.ms-dropdown.open .ms-dropdown-chevron {
+    transform: rotate(180deg);
+}
+
+/* ==========================================================================
+   Dropdown Component
+   ==========================================================================
+   Usage:
+   <div class="ms-dropdown">
+       <div class="ms-dropdown-toggle">...</div>
+       <ul class="ms-dropdown-menu ms-dropdown-menu-right">
+           <li><a class="ms-dropdown-item" href="#">Item</a></li>
+           <li class="ms-dropdown-divider"></li>
+       </ul>
+   </div>
+   ========================================================================== */
+.ms-dropdown {
+    position: relative;
+    display: inline-block;
+}
+
+.ms-dropdown-toggle {
+    cursor: pointer;
+}
+
+.ms-dropdown-menu {
+    display: none;
+    position: absolute;
+    top: calc(100% + 8px);
+    left: 0;
+    min-width: 180px;
+    padding: 0.5rem 0;
+    margin: 0;
+    background-color: var(--ms-white);
+    border: 1px solid rgba(0, 0, 0, 0.05);
+    border-radius: 0.75rem;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    list-style: none;
+    z-index: 1050;
+    animation: ms-fade-in-down 0.2s ease-out forwards;
+}
+
+@keyframes ms-fade-in-down {
+    0% {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.ms-dropdown-menu-right {
+    left: auto;
+    right: 0;
+}
+
+@media (max-width: 767px) {
+    .ms-navbar-collapse .ms-dropdown-menu {
+        position: static;
+        float: none;
+        margin-top: 0;
+        background-color: transparent;
+        border: 0;
+        box-shadow: none;
+        padding-right: 1rem;
+        padding-left: 0;
+        text-align: right;
+    }
+
+    .ms-navbar-collapse .ms-dropdown-item {
+        color: rgba(255, 255, 255, 0.75);
+        padding: 0.5rem 1rem;
+        justify-content: flex-end;
+    }
+
+    .ms-navbar-collapse .ms-dropdown-item:hover,
+    .ms-navbar-collapse .ms-dropdown-item:focus {
+        color: var(--ms-white);
+        background-color: transparent;
+    }
+
+    .ms-navbar-collapse .ms-dropdown-divider {
+        background-color: rgba(255, 255, 255, 0.1);
+    }
+}
+
+.ms-dropdown-menu.show {
+    display: block;
+}
+
+/* Nested Dropdown Submenu */
+.ms-dropdown-submenu {
+    position: relative;
+}
+
+.ms-dropdown-submenu > .ms-dropdown-menu {
+    top: 0;
+    left: 100%;
+    margin-top: -8px;
+    margin-left: 0;
+    display: none;
+}
+
+/* Show submenu on hover on desktop */
+@media (min-width: 768px) {
+    .ms-dropdown-submenu:hover > .ms-dropdown-menu {
+        display: block;
+    }
+}
+
+/* Toggle via JS: add/remove .open on parent .ms-dropdown */
+.ms-dropdown.open>.ms-dropdown-menu,
+.ms-dropdown-submenu.open>.ms-dropdown-menu {
+    display: block;
+}
+
+.ms-dropdown-item {
+    display: block;
+    width: 100%;
+    padding: 0.45rem 1.5rem;
+    clear: both;
+    font-weight: 400;
+    color: var(--ms-dark);
+    text-align: inherit;
+    white-space: nowrap;
+    background-color: transparent;
+    border: 0;
+    text-decoration: none;
+    cursor: pointer;
+    transition: background-color 0.2s ease, color 0.2s ease;
+    position: relative;
+}
+
+/* Indented Dropdown Item (for Hierarchy under Group Headers) */
+.ms-dropdown-group-item {
+    padding-left: 2.5rem;
+    /* Indented left padding to show hierarchy */
+}
+
+.ms-dropdown-item:hover,
+.ms-dropdown-item:focus {
+    background-color: var(--ms-light);
+    /* Assuming this is a very light tint */
+    color: var(--ms-primary);
+    text-decoration: none;
+}
+
+/* Custom Active Pill Style */
+.ms-dropdown-item.active {
+    font-weight: 600;
+    color: var(--ms-primary);
+    background-color: rgba(127, 179, 130, 0.08);
+    /* Faint primary tint */
+}
+
+.ms-dropdown-item.active::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    height: 60%;
+    width: 3px;
+    background-color: var(--ms-primary);
+    border-radius: 0 4px 4px 0;
+}
+
+.ms-dropdown-item.ms-text-danger:hover {
+    background-color: #fff0f0;
+}
+
+.ms-dropdown-divider {
+    height: 0;
+    margin: 0.4rem 0;
+    overflow: hidden;
+    border-top: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+/* ==========================================================================
+   Content Area
+   ========================================================================== */
+#app-content {
+    flex: 1 0 auto;
+    padding-bottom: 2rem;
+}
+
+/* ==========================================================================
+   Dashboard & Additional Utilities
+   ========================================================================== */
+
+/* List Group */
+.ms-list-group {
+    display: flex;
+    flex-direction: column;
+    padding-left: 0;
+    margin-bottom: 0;
+    border-radius: var(--ms-border-radius);
+}
+
+.ms-list-group-item {
+    position: relative;
+    display: block;
+    padding: 0.75rem 1.25rem;
+    background-color: var(--ms-white);
+    border: 1px solid rgba(0, 0, 0, 0.125);
+}
+
+.ms-list-group-item:first-child {
+    border-top-left-radius: inherit;
+    border-top-right-radius: inherit;
+}
+
+.ms-list-group-item:last-child {
+    border-bottom-right-radius: inherit;
+    border-bottom-left-radius: inherit;
+}
+
+.ms-list-group-flush>.ms-list-group-item {
+    border-width: 0 0 1px;
+    border-radius: 0;
+}
+
+.ms-list-group-flush>.ms-list-group-item:last-child {
+    border-bottom-width: 0;
+}
+
+/* Typography Sizing */
+.ms-fs-sm {
+    font-size: 0.875rem !important;
+}
+
+.ms-fs-xs {
+    font-size: 0.75rem !important;
+}
+
+/* Backgrounds */
+.ms-bg-light {
+    background-color: var(--ms-light) !important;
+}
+
+/* Sizes & Behaviors */
+.ms-overflow-y-auto {
+    overflow-y: auto !important;
+}
+
+.ms-h-100 {
+    height: 100% !important;
+}
+
+.ms-h-300 {
+    height: 300px !important;
+}
+
+/* Borders */
+.border-start {
+    border-left: 1px solid rgba(0, 0, 0, 0.125) !important;
+}
+
+.border-3 {
+    border-width: 3px !important;
+}
+
+.border-primary {
+    border-color: var(--ms-primary) !important;
+}
+
+/* Responsive Grid (md breakpoint) */
+@media (min-width: 768px) {
+    .ms-col-md-5 {
+        flex: 0 0 41.666667%;
+        max-width: 41.666667%;
+        padding-right: 15px;
+        padding-left: 15px;
+    }
+
+    .ms-col-md-7 {
+        flex: 0 0 58.333333%;
+        max-width: 58.333333%;
+        padding-right: 15px;
+        padding-left: 15px;
+    }
+}

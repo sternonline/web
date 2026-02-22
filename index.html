@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MS Web App</title>
+    <!-- Google Fonts: Sarabun -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/ms.css">
+</head>
+
+<body>
+    <div class="ms-app" id="app">
+
+        <!-- MS Loading Screen (components are injected before this by starter.js) -->
+        <div class="ms-loading-screen" id="ms-loader">
+            <div class="ms-loader-content">
+                <div class="ms-loader-spinner"></div>
+                <h2 class="ms-loader-brand">MS App</h2>
+                <p class="ms-loader-text" data-ms-i18n="loader.preparing">กำลังเตรียมระบบ...</p>
+                <div class="ms-progress ms-progress-sm" style="width: 200px; margin: 15px auto 0;">
+                    <div class="ms-progress-bar ms-progress-indeterminate"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- MS Query Library -->
+    <script src="js/ms.js"></script>
+    <!-- App Starter & Validation -->
+    <script src="js/starter.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,82 @@
+{
+    "lang": {
+        "current": "中文",
+        "en": "英语",
+        "th": "泰语",
+        "zh": "中文",
+        "fr": "法语",
+        "ja": "日语"
+    },
+    "nav": {
+        "home": "首页",
+        "promotions": "促销活动",
+        "login": "登录",
+        "register": "注册"
+    },
+    "user": {
+        "guest": "访客",
+        "login_business": "登录 \/ 商业",
+        "dashboard": "仪表盘",
+        "profile": "个人资料",
+        "logout": "退出登录"
+    },
+    "loader": {
+        "preparing": "正在准备系统...",
+        "preparing_user": "正在准备用户数据..."
+    },
+    "auth": {
+        "title": "商户登录",
+        "subtitle": "访问您的商家仪表板",
+        "username": "用户名",
+        "username_placeholder": "输入您的用户名",
+        "password": "密码",
+        "password_placeholder": "输入您的密码",
+        "login_btn": "登录仪表板",
+        "no_account": "还没有账号？",
+        "register_here": "在此注册",
+        "login_success": "登录成功！",
+        "login_error": "用户名或密码无效"
+    },
+    "common": {
+        "loading": "加载中...",
+        "error": "发生错误",
+        "not_found": "页面未找到",
+        "save": "保存",
+        "cancel": "取消",
+        "confirm": "确认",
+        "close": "关闭",
+        "search": "搜索"
+    },
+    "menu.admin": "Administration",
+    "menu.settings": "设置",
+    "menu.super.admin": "Super Admin",
+    "menu.sa.businesses": "Businesses",
+    "menu.sa.users": "All Users",
+    "menu.sa.roles": "Roles",
+    "menu.admin.employees": "Employees",
+    "menu.admin.sales": "Sales",
+    "menu.settings.services": "Services",
+    "menu.employees": "Staff Zone",
+    "menu.employees.roster": "Roster",
+    "menu.customer": "客户",
+    "menu.booking": "预订",
+    "menu.pos": "POS",
+    "menu.pos.sell.summary": "Sell Summary",
+    "menu.pos.sell": "Sell",
+    "menu.pos.servicein": "Check-in",
+    "menu.pos.serviceout": "Check-out",
+    "menu.pos.service.summary": "Service Summary",
+    "menu.admin.rooms": "Rooms",
+    "menu.sa.migration": "Migration",
+    "menu.settings.options": "Options",
+    "menu.reports": "报告",
+    "reports.deposit_title": "Deposit & Liability Report",
+    "menu.reports_sell": "Sales Report",
+    "menu.reports_service": "Service Usage",
+    "menu.reports_commission": "Commission",
+    "menu.reports_wage": "Wage",
+    "menu.booking_tax": "Booking Tax",
+    "reports.attendances_title": "Attendance Report",
+    "menu.settings.payments": "Payment Methods",
+    "menu.sa.version_control": "Version Control"
+}

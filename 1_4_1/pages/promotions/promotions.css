@@ -1,0 +1,10 @@
+/* Promotions Module Specific Styles */
+#promotions-list .ms-card {
+    transition: transform 0.2s;
+    height: 100%;
+}
+
+#promotions-list .ms-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--ms-box-shadow-lg);
+}

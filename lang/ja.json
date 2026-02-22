@@ -1,0 +1,82 @@
+{
+    "lang": {
+        "current": "日本語",
+        "en": "英語",
+        "th": "タイ語",
+        "zh": "中国語",
+        "fr": "フランス語",
+        "ja": "日本語"
+    },
+    "nav": {
+        "home": "ホーム",
+        "promotions": "プロモーション",
+        "login": "ログイン",
+        "register": "登録"
+    },
+    "user": {
+        "guest": "ゲスト",
+        "login_business": "ログイン \/ ビジネス",
+        "dashboard": "ダッシュボード",
+        "profile": "プロフィール",
+        "logout": "ログアウト"
+    },
+    "loader": {
+        "preparing": "システムを準備中...",
+        "preparing_user": "ユーザーデータを準備中..."
+    },
+    "auth": {
+        "title": "ビジネスログイン",
+        "subtitle": "加盟店ダッシュボードにアクセスする",
+        "username": "ユーザー名",
+        "username_placeholder": "ユーザー名を入力",
+        "password": "パスワード",
+        "password_placeholder": "パスワードを入力",
+        "login_btn": "ダッシュボードにログイン",
+        "no_account": "アカウントをお持ちでないですか？",
+        "register_here": "ここに登録",
+        "login_success": "ログインに成功しました！",
+        "login_error": "無効なユーザー名またはパスワード"
+    },
+    "common": {
+        "loading": "読み込み中...",
+        "error": "エラーが発生しました",
+        "not_found": "ページが見つかりません",
+        "save": "保存",
+        "cancel": "キャンセル",
+        "confirm": "確認",
+        "close": "閉じる",
+        "search": "検索"
+    },
+    "menu.admin": "Administration",
+    "menu.settings": "設定",
+    "menu.super.admin": "Super Admin",
+    "menu.sa.businesses": "Businesses",
+    "menu.sa.users": "All Users",
+    "menu.sa.roles": "Roles",
+    "menu.admin.employees": "Employees",
+    "menu.admin.sales": "Sales",
+    "menu.settings.services": "Services",
+    "menu.employees": "Staff Zone",
+    "menu.employees.roster": "Roster",
+    "menu.customer": "お客様",
+    "menu.booking": "予約",
+    "menu.pos": "POS",
+    "menu.pos.sell.summary": "Sell Summary",
+    "menu.pos.sell": "Sell",
+    "menu.pos.servicein": "Check-in",
+    "menu.pos.serviceout": "Check-out",
+    "menu.pos.service.summary": "Service Summary",
+    "menu.admin.rooms": "Rooms",
+    "menu.sa.migration": "Migration",
+    "menu.settings.options": "Options",
+    "menu.reports": "レポート",
+    "reports.deposit_title": "Deposit & Liability Report",
+    "menu.reports_sell": "Sales Report",
+    "menu.reports_service": "Service Usage",
+    "menu.reports_commission": "Commission",
+    "menu.reports_wage": "Wage",
+    "menu.booking_tax": "Booking Tax",
+    "reports.attendances_title": "Attendance Report",
+    "menu.settings.payments": "Payment Methods",
+    "menu.sa.version_control": "Version Control"
+}

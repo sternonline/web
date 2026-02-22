@@ -1,0 +1,17 @@
+/* Home Module Specific Styles */
+#home-promos-container .ms-card {
+    transition: transform 0.2s;
+}
+
+#home-promos-container .ms-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--ms-box-shadow-lg);
+}
+
+.home-partner-card {
+    padding: 1rem;
+    text-align: center;
+    background: var(--ms-white);
+    border-radius: var(--ms-border-radius);
+    box-shadow: var(--ms-box-shadow);
+}

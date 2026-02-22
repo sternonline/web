@@ -1,0 +1,31 @@
+<div class="ms-hero" style="margin-bottom: 2rem; border: none;">
+    <h1>Discover Great Deals Locally</h1>
+    <p>Find the best promotions from your favorite shops, cafes, and services.</p>
+    <div class="ms-mt-4">
+        <button class="ms-btn ms-btn-light ms-btn-lg" onclick="app.navigate('promotions')">Browse All Promotions</button>
+    </div>
+</div>
+
+<div class="ms-container ms-mb-5" id="home-promos-container">
+    <h2 class="ms-mb-4 ms-text-center">🎁 Latest Promotions</h2>
+    <div class="ms-row" id="home-promos-list">
+        <!-- Promos will be injected here by home.js -->
+    </div>
+</div>
+
+<div class="ms-container ms-text-center ms-mb-5">
+    <h2 class="ms-mb-4">🤝 Participating Businesses</h2>
+    <div class="ms-row ms-justify-content-center" id="home-partners-list">
+        <!-- Partners will be injected here by home.js -->
+    </div>
+</div>
+
+<div class="ms-card" style="background-color: var(--ms-light); border: none; padding: 2rem 0;">
+    <div class="ms-container ms-text-center">
+        <h2>Are you a business owner?</h2>
+        <p class="ms-mt-2 ms-mb-4">Reach thousands of customers by promoting your deals on our platform.</p>
+        <div class="ms-text-center">
+            <button class="ms-btn ms-btn-primary ms-btn-lg" onclick="app.navigate('register')">Partner With Us</button>
+        </div>
+    </div>
+</div>

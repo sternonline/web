@@ -1,0 +1,82 @@
+{
+    "lang": {
+        "current": "TH",
+        "en": "อังกฤษ",
+        "th": "ไทย",
+        "zh": "จีน",
+        "fr": "ฝรั่งเศส",
+        "ja": "ญี่ปุ่น"
+    },
+    "nav": {
+        "home": "หน้าแรก",
+        "promotions": "โปรโมชั่น",
+        "login": "เข้าสู่ระบบ",
+        "register": "สมัครสมาชิก"
+    },
+    "user": {
+        "guest": "ผู้เยี่ยมชม",
+        "login_business": "เข้าสู่ระบบ \/ ธุรกิจ",
+        "dashboard": "แดชบอร์ด",
+        "profile": "โปรไฟล์",
+        "logout": "ออกจากระบบ"
+    },
+    "loader": {
+        "preparing": "กำลังเตรียมระบบ...",
+        "preparing_user": "กำลังเตรียมข้อมูล user..."
+    },
+    "auth": {
+        "title": "เข้าสู่ระบบร้านค้า",
+        "subtitle": "เข้าดูแดชบอร์ดจัดการธุรกิจของคุณ",
+        "username": "ชื่อผู้ใช้",
+        "username_placeholder": "กรอกชื่อผู้ใช้ของคุณ",
+        "password": "รหัสผ่าน",
+        "password_placeholder": "กรอกรหัสผ่านของคุณ",
+        "login_btn": "เข้าสู่ระบบแดชบอร์ด",
+        "no_account": "ยังไม่มีบัญชีใช่ไหม?",
+        "register_here": "ลงทะเบียนที่นี่",
+        "login_success": "เข้าสู่ระบบสำเร็จ!",
+        "login_error": "ชื่อผู้ใช้หรือรหัสผ่านไม่ถูกต้อง"
+    },
+    "common": {
+        "loading": "กำลังโหลด...",
+        "error": "เกิดข้อผิดพลาด",
+        "not_found": "ไม่พบหน้าที่ต้องการ",
+        "save": "บันทึก",
+        "cancel": "ยกเลิก",
+        "confirm": "ยืนยัน",
+        "close": "ปิด",
+        "search": "ค้นหา"
+    },
+    "menu.admin": "การจัดการระบบ",
+    "menu.settings": "ตั้งค่า",
+    "menu.super.admin": "ผู้ดูแลระบบสูงสุด",
+    "menu.sa.businesses": "จัดการธุรกิจ",
+    "menu.sa.users": "ผู้ใช้งานทั้งหมด",
+    "menu.sa.roles": "บทบาทและสิทธิ์",
+    "menu.admin.employees": "พนักงาน",
+    "menu.admin.sales": "การขาย",
+    "menu.settings.services": "บริการ",
+    "menu.employees": "โซนพนักงาน",
+    "menu.employees.roster": "ตารางการทำงาน",
+    "menu.customer": "ลูกค้า",
+    "menu.booking": "การจอง",
+    "menu.pos": "จุดขาย (POS)",
+    "menu.pos.sell.summary": "สรุปการขาย",
+    "menu.pos.sell": "ขาย",
+    "menu.pos.servicein": "ใช้บริการ (Check-in)",
+    "menu.pos.serviceout": "ทำรายการเสร็จ (Check-out)",
+    "menu.pos.service.summary": "สรุปบริการ",
+    "menu.admin.rooms": "ห้องบริการ",
+    "menu.sa.migration": "ฐานข้อมูล Migration",
+    "menu.settings.options": "ตัวเลือกเพิ่มเติม",
+    "menu.reports": "รายงาน",
+    "reports.deposit_title": "รายงานเงินฝากและภาระหนี้สิน",
+    "menu.reports_sell": "รายงานการขาย",
+    "menu.reports_service": "รายงานการใช้บริการ",
+    "menu.reports_commission": "รายงานค่าคอมมิชชั่น",
+    "menu.reports_wage": "รายงานค่าจ้าง",
+    "menu.booking_tax": "ภาษีการจอง",
+    "reports.attendances_title": "รายงานการเข้างาน",
+    "menu.settings.payments": "ช่องทางชำระเงิน",
+    "menu.sa.version_control": "จัดการเวอร์ชันระบบ"
+}
